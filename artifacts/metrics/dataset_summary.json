@@ -1,0 +1,43 @@
+{
+  "raw_counts": [
+    46,
+    48,
+    46
+  ],
+  "cells": 124,
+  "cycles": 100501,
+  "partitions": {
+    "primary": 43,
+    "train": 41,
+    "secondary": 40
+  },
+  "missing_or_invalid_summaries": {
+    "QDischarge": 42,
+    "QCharge": 42,
+    "IR": 62,
+    "Tavg": 0,
+    "Tmax": 0,
+    "Tmin": 0,
+    "chargetime": 52
+  },
+  "duplicate_cell_cycles": 0,
+  "invalid_early_traces": 54,
+  "raw_label_differences": 0,
+  "sources": [
+    {
+      "path": "2017-05-12_batchdata_updated_struct_errorcorrect.mat",
+      "size": 3025320241,
+      "sha256": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba"
+    },
+    {
+      "path": "2017-06-30_batchdata_updated_struct_errorcorrect.mat",
+      "size": 2007331155,
+      "sha256": "63ab200d09ecb237fee5ef3a5c5db76e3212e3206a0bd92f769e1427fed338b8"
+    },
+    {
+      "path": "2018-04-12_batchdata_updated_struct_errorcorrect.mat",
+      "size": 3236690412,
+      "sha256": "62c30e413b63e6144720e016deed3661fac8468641794a5807b123fe84717998"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Training budgets used by scripts/run_experiments.py
+classical_trials: 3
+deep_max_epochs: 150
+deep_cpu_workers: 4

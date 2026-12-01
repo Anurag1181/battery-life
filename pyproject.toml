@@ -1,0 +1,16 @@
+[project]
+name = "battery-life-prediction"
+version = "1.0.0"
+description = "Early-cycle prediction on the Severson MATR battery cohort"
+requires-python = ">=3.11,<3.13"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
